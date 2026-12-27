@@ -3,7 +3,7 @@ date: '2022-12-21'
 title: 'Technical Writer'
 company: 'Google Season of Docs'
 location: 'Remote'
-range: 'May 22 - Present'
+range: 'From May 2022' # TODO: add end date
 url: 'https://developers.google.com/season-of-docs'
 showInProjects: false
 ---

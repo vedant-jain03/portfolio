@@ -65,28 +65,28 @@ const Hero = () => {
   const one = <h1>Hi, my name is</h1>;
   const two = <h2 className="big-heading">Vedant Jain.</h2>;
   const three = (
-    <h3 className="big-heading big-heading-two">Open Source Enthusiast and Software Developer.</h3>
+    <h3 className="big-heading big-heading-two">Engineer at GitLab. Open source maintainer.</h3>
   );
   const four = (
     <>
       <p>
-        I am working as SDE intern at Atlan, worked as Student Developer in{' '}
-        <a href="https://summerofcode.withgoogle.com/" target="_blank" rel="noreferrer">
-          Google Summer of Code' 22
+        I am an engineer at{' '}
+        <a href="https://about.gitlab.com/" target="_blank" rel="noreferrer">
+          GitLab
         </a>{' '}
-        with the{' '}
+        and a maintainer and org admin at{' '}
         <a href="https://github.com/CircuitVerse" target="_blank" rel="noreferrer">
           CircuitVerse
+        </a>
+        , where I went from{' '}
+        <a href="https://summerofcode.withgoogle.com/" target="_blank" rel="noreferrer">
+          Google Summer of Code
         </a>{' '}
-        Organization and as a Technical Writer in{' '}
-        <a href="https://developers.google.com/season-of-docs" target="_blank" rel="noreferrer">
-          Google season of Docs' 22
-        </a>{' '}
-        with The{' '}
-        <a href="https://github.com/PalisadoesFoundation" target="_blank" rel="noreferrer">
-          Palisadoes
-        </a>{' '}
-        Organization.
+        contributor to mentor to org admin. I also make videos about open source and GSoC on{' '}
+        <a href="https://www.youtube.com/@vjainbuilds" target="_blank" rel="noreferrer">
+          YouTube
+        </a>
+        .
       </p>
     </>
   );

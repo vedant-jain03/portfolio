@@ -7,6 +7,10 @@ module.exports = {
       url: 'https://github.com/vedant-jain03',
     },
     {
+      name: 'YouTube',
+      url: 'https://www.youtube.com/@vjainbuilds',
+    },
+    {
       name: 'Twitter',
       url: 'https://twitter.com/vedantj_03',
     },
