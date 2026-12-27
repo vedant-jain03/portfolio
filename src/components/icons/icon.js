@@ -14,7 +14,8 @@ import {
   IconLogo,
   IconPlayStore,
   IconStar,
-  IconTwitter
+  IconTwitter,
+  IconYouTube,
 } from '@components/icons';
 
 const Icon = ({ name }) => {
@@ -47,6 +48,8 @@ const Icon = ({ name }) => {
       return <IconStar />;
     case 'Twitter':
       return <IconTwitter />;
+    case 'YouTube':
+      return <IconYouTube />;
     default:
       return <IconExternal />;
   }

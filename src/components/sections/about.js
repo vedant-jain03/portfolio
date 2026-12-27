@@ -148,19 +148,28 @@ const About = () => {
         <StyledText>
           <div>
             <p className="about_para">
-              Hello! My name is Vedant Jain. I am undergrad student pursuing my bachelors degree in
-              computer science branch from Gyan Ganga Institute of Technology and Sciences, Jabalpur
-              (M.P.), India.
+              Hello! My name is Vedant Jain. I am an engineer at GitLab, based in India.
             </p>
 
             <p className="about_para">
-              I am Enthusiastic about Open Source, Full-stack Development, Software Development and
-              Hackathons.
+              Open source is where I grew. I applied to Google Summer of Code with Chromium in 2021
+              and was not selected. In 2022 I was a GSoC contributor with CircuitVerse, I have been a
+              mentor there since 2023, and for the last two years I have been an org admin and
+              maintainer, helping to choose the next contributors.
             </p>
 
             <p className="about_para">
-              I am working as SDE intern @Atlan, GSoC'23 Mentor & GSoC'22 Mentee @CircuitVerse,
-              x-SDE intern @Farmako, GSoD'22 @Talawa.
+              I also create content about open source and GSoC on my{' '}
+              <a href="https://www.youtube.com/@vjainbuilds" target="_blank" rel="noreferrer">
+                YouTube channel
+              </a>
+              . Every video is researched and based on what I have actually been through, never
+              clickbait.
+            </p>
+
+            <p className="about_para">
+              Before GitLab, I was an SDE intern at Atlan and Farmako, and a technical writer in
+              Google Season of Docs &apos;22 with Talawa.
             </p>
 
             <p className="about_para">
